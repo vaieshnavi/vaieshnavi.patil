@@ -1,284 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vai Portfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Museum of Vai</title>
+<meta name="claude:search" content="A playful portfolio for Vai, a data science student, designed as a small museum. Visitors walk through oxblood and racing green rooms and open exhibits about projects, work, leadership and writing.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,800;1,500&family=EB+Garamond:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --accent: #4a90e2;
-    --bg-fun: #fdf6f0;
-    --bg-serious: #ffffff;
-    --font-fun: 'Comic Sans MS', cursive, sans-serif;
-    --font-serious: 'Merriweather', serif;
-  }
-
-  body {
-    margin: 0;
-    font-family: var(--font-fun);
-    background-color: var(--bg-fun);
-    color: #222;
-    transition: all 0.5s ease;
-  }
-
-  header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 2rem;
-    position: sticky;
-    top: 0;
-    background: rgba(255,255,255,0.9);
-    z-index: 100;
-  }
-
-  .toggle-btn {
-    cursor: pointer;
-    background: var(--accent);
-    color: white;
-    border: none;
-    padding: 0.5rem 1rem;
-    border-radius: 20px;
-    font-weight: bold;
-    transition: background 0.3s;
-  }
-
-  .toggle-btn:hover {
-    background: #357ABD;
-  }
-
-  section {
-    padding: 5rem 2rem;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-  }
-
-  .hero {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  }
-
-  .hero h1 {
-    font-size: 3rem;
-    margin: 0;
-  }
-
-  .hero p {
-    font-size: 1.5rem;
-  }
-
-  .btn {
-    margin-top: 2rem;
-    padding: 0.7rem 1.5rem;
-    border-radius: 20px;
-    border: none;
-    cursor: pointer;
-    background: var(--accent);
-    color: white;
-    font-weight: bold;
-    transition: background 0.3s;
-  }
-
-  .btn:hover { background: #357ABD; }
-
-  /* Projects */
-  .projects-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2rem;
-    justify-content: center;
-  }
-
-  .project-card {
-    background: #fff;
-    border-radius: 10px;
-    padding: 1rem;
-    width: 300px;
-    cursor: pointer;
-    transition: transform 0.3s, box-shadow 0.3s;
-  }
-
-  .project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-  }
-
-  /* Nested modal */
-  .modal-bg {
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,0.6);
-    display: none;
-    align-items: center;
-    justify-content: center;
-    z-index: 200;
-  }
-
-  .modal {
-    background: white;
-    padding: 2rem;
-    border-radius: 15px;
-    max-width: 800px;
-    max-height: 80vh;
-    overflow-y: auto;
-    position: relative;
-  }
-
-  .modal h2 { margin-top: 0; }
-  .close-btn {
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-    cursor: pointer;
-    background: var(--accent);
-    color: white;
-    border: none;
-    padding: 0.3rem 0.7rem;
-    border-radius: 10px;
-    font-weight: bold;
-  }
-
-  /* Fun mode styles */
-  body.fun-mode {
-    background-color: var(--bg-fun);
-    font-family: var(--font-fun);
-  }
-
-  /* Serious mode styles */
-  body.serious-mode {
-    background-color: var(--bg-serious);
-    font-family: var(--font-serious);
-  }
-
-  /* Nested pages inside projects */
-  .sub-page {
-    margin-top: 1rem;
-    padding: 1rem;
-    background: #f5f5f5;
-    border-radius: 10px;
-  }
-
-  .poem {
-    font-style: italic;
-    color: #555;
-    cursor: pointer;
-    margin-bottom: 1rem;
-  }
+:root{--ink:#1f1a14;--paper:#f3ead7;--tom:#6b1f2a;--blue:#14382b;--mus:#b8954f;--mint:#14382b;--pink:#0f2a20;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--pink);color:var(--ink);font:1.05rem/1.55 "EB Garamond",sans-serif}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1;margin:0 0 .6rem}
+h1{font-size:clamp(3rem,11vw,7rem);font-weight:900}h2{font-size:clamp(2.2rem,6vw,3.6rem)}h3{font-size:1.5rem}
+section{padding:4rem max(1.2rem,calc((100% - 1000px)/2))}
+a{color:inherit}button,.btn{font:700 1rem "EB Garamond",sans-serif;color:var(--ink);background:var(--paper);border:3px solid var(--ink);border-radius:99px;padding:.6rem 1.1rem;cursor:pointer;box-shadow:4px 4px 0 var(--ink);text-decoration:none;display:inline-block}
+button:active{transform:translate(4px,4px);box-shadow:none}:focus-visible{outline:4px dashed var(--ink);outline-offset:4px}
+nav{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.hero{display:flex;flex-wrap:wrap;gap:2.5rem;align-items:center}.hero>div{flex:1 1 320px}
+.frame{flex:0 1 300px;margin:auto;background:var(--blue);border:18px solid var(--mus);outline:4px solid var(--ink);border-radius:50% 50% 8px 8px;aspect-ratio:3/4;position:relative;box-shadow:12px 12px 0 var(--ink)}
+.eye{position:absolute;top:36%;width:64px;height:64px;border-radius:50%;background:#fff;border:4px solid var(--ink)}.eye i{position:absolute;width:24px;height:24px;left:16px;top:16px;border-radius:50%;background:var(--ink)}
+.mouth{position:absolute;left:38%;top:66%;width:24%;height:8px;border-radius:9px;background:var(--pink);transition:.2s}.frame:hover .mouth{height:34px;border-radius:0 0 40px 40px}
+.plaque{background:var(--paper);border:2px solid var(--ink);padding:.5rem .8rem;font-size:.9rem;position:absolute;bottom:-1.6rem;left:8%;right:8%;text-align:center}
+.room1{background:var(--blue);color:var(--paper)}.room2{background:var(--mus)}.room3{background:var(--mint)}.room4{background:var(--tom)}.shop{background:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.8rem;margin-top:2rem}
+.ex{background:var(--paper);color:var(--ink);border:4px solid var(--ink);padding:1.4rem;box-shadow:8px 8px 0 var(--ink)}
+.ex:nth-child(odd){rotate:-1deg}.ex:nth-child(even){rotate:1deg}
+summary{cursor:pointer;font-weight:700;text-decoration:underline wavy var(--tom);text-underline-offset:4px}
+.slip{margin-top:2rem}.bar{height:28px;background:var(--tom);border:3px solid var(--ink);border-radius:99px;width:100%;transition:width .9s cubic-bezier(.6,-.3,.3,1.4)}
+.pins{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;justify-content:center}
+.pin{width:210px;height:210px;border-radius:50%;border:4px solid var(--ink);background:var(--pink);display:grid;place-content:center;text-align:center;padding:1.2rem;box-shadow:6px 6px 0 var(--ink);line-height:1.3}
+.pin b{font:900 1.5rem/1.1 "Playfair Display",Georgia,serif;display:block}
+#note{min-height:5rem;font:400 clamp(1.5rem,4vw,2.3rem)/1.25 "Playfair Display",Georgia,serif;margin:1.5rem 0}
+footer{font-size:.9rem;margin-top:2.5rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body{font-size:1.2rem}
+.hero,.room3{color:var(--paper)}.room1,.room4{background:var(--tom);color:var(--paper)}.room2{background:var(--paper)}
+h1,h2{font-weight:500;color:inherit}h1,.hero h1{font-style:italic}
+section{border-bottom:6px double var(--mus)}
+button,.btn{border:1px solid var(--mus);border-radius:2px;box-shadow:none;outline:1px solid var(--mus);outline-offset:3px}
+:focus-visible{outline:3px solid var(--mus)}
+.ex,.ex:nth-child(n){rotate:none;border:6px double var(--mus);box-shadow:none}
+.pin{background:var(--blue);color:var(--paper);border:6px double var(--mus);box-shadow:none}
+.bar{background:var(--mus);border-width:1px}
+.record{flex:0 0 auto;margin:auto;width:min(300px,80vw);aspect-ratio:1;border-radius:50%;padding:0;border:8px solid var(--mus);background:repeating-radial-gradient(circle,#111 0 4px,#2b2620 5px 6px);display:grid;place-items:center}
+.record:active{transform:none}
+.record span{width:42%;aspect-ratio:1;border-radius:50%;background:var(--tom);border:3px double var(--mus);display:grid;place-items:center;color:var(--paper);font:italic 500 4rem "Playfair Display",Georgia,serif}
+.record.on,.record:hover{animation:spin 3s linear infinite}@keyframes spin{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){.record{animation:none!important}}
+#pins{margin-top:1.5rem;display:flex;justify-content:center;overflow-x:auto}
 </style>
 </head>
-<body class="fun-mode">
-
-<header>
-  <h3>Vai Portfolio</h3>
-  <button class="toggle-btn" onclick="toggleMode()">Fun / Serious</button>
-</header>
-
-<!-- Hero -->
-<section class="hero" id="home">
-  <h1>Hi, I’m Vaishnavi</h1>
-  <p>Part poet, part coder, full chaos.</p>
-  <button class="btn" onclick="scrollToSection('projects')">See Projects</button>
+<body>
+<main>
+<section class="hero">
+  <div>
+    <h1>The Museum of Vai</h1>
+    <p>A small institution devoted to Vaishnavi, who studies data science in Pune, works in a founder’s office and writes things down. Admission is free. Touching the exhibits is encouraged.</p>
+    <nav><a class="btn" href="#work">Things she built</a><a class="btn" href="#jobs">Things she runs</a><a class="btn" href="#words">Things she writes</a></nav>
+  </div>
+  <button class="record" aria-label="Spin the record" aria-pressed="false" onclick="this.setAttribute('aria-pressed',this.classList.toggle('on'))"><span>V</span></button>
 </section>
 
-<!-- Projects -->
-<section id="projects">
-  <h2 style="text-align:center;">Projects</h2>
-  <div class="projects-container">
-    <div class="project-card" onclick="openModal('proj1')">
-      <h3>Brain Tumour Detection</h3>
-      <p>AI project analyzing MRI datasets</p>
-    </div>
-    <div class="project-card" onclick="openModal('proj2')">
-      <h3>Management Simulation</h3>
-      <p>Decision-making & strategy model</p>
-    </div>
+<section class="room1" id="work">
+  <h2>The Hall of Built Things</h2>
+  <p>Each one began as a reasonable question.</p>
+  <div class="grid">
+    <article class="ex"><h3>Sales Intelligence Platform</h3><p>A three-page Streamlit dashboard that forecasts sales from SAP data, built out of an internship at Bosch Chassis Systems.</p><details><summary>Read the placard</summary><p>Forecasting with ARIMA, SARIMA, Prophet and XGBoost. Much of the work was cleaning: one customer can have many names, and an internal company can pose as a top client.</p></details></article>
+    <article class="ex"><h3>Elaris</h3><p>A concept for preventive health that keeps a long memory of a person’s health context. It supports decisions and does not diagnose.</p><details><summary>Read the placard</summary><p>A product development case study, with a pitch deck and an academic poster.</p></details></article>
+    <article class="ex"><h3>Saanjh</h3><p>A premium home décor startup, imagined at dusk, with a pitch deck and a financial model for a ₹1–2 crore seed round.</p><details><summary>Read the placard</summary><p>Includes a funding plan and investor exit scenarios, built in openpyxl.</p></details></article>
+    <article class="ex"><h3>Brain Tumour Detection</h3><p>An AI project working with MRI scans.</p><details><summary>Read the placard</summary><p>A study project exploring how models read medical images. It is not a diagnostic tool.</p></details></article>
+    <article class="ex"><h3>Management Simulation</h3><p>Decisions under constraint, tested across scenarios to see what each one costs.</p></article>
+    <article class="ex"><h3>Udaan Foundation</h3><p>A one-pager and process note for a fictional NGO working on menstrual health in rural India.</p><details><summary>Read the placard</summary><p>It started pink. It is now a deep terracotta.</p></details></article>
+  </div>
+  <article class="ex slip"><h3>The duty slip machine</h3><p>At IRA Elite Services, she built a website where one input is read by AI to draft a trip’s duty slip. The fields stay editable and it downloads as a PDF.</p>
+    <div class="bar" id="bar"></div><p id="time" aria-live="polite">By hand in Excel: about 20 minutes per slip.</p>
+    <button id="run">Use the machine</button></article>
+</section>
+
+<section class="room2" id="jobs">
+  <h2>The Room of Many Hats</h2>
+  <p>All of these are worn by one head.</p>
+  <div class="pins">
+    <div class="pin"><b>Founder’s office</b>Intern at IRA Elite Services, premium passenger mobility. Came for branding, stayed for operations.</div>
+    <div class="pin"><b>Placement Coordinator</b>SSPU</div>
+    <div class="pin"><b>NSS Finance Lead</b>SSPU. Minds the money.</div>
+    <div class="pin"><b>AXIOM</b>Leads the student organisation and wrote up its eight pillars.</div>
+    <div class="pin"><b>HPAIR</b>Attended in Tokyo, 2025. Selected for Harvard, 2026.</div>
   </div>
 </section>
 
-<!-- Notes / Journal -->
-<section id="notes">
-  <h2 style="text-align:center;">Journal & Poems</h2>
-  <div class="poem" onclick="openModal('poem1')">“Data flows like rivers, thoughts like clouds…”</div>
-  <div class="poem" onclick="openModal('poem2')">“Coffee fuels the code, strategy fuels the soul…”</div>
+<section class="room3" id="words">
+  <h2>The Reading Room</h2>
+  <p>The Substack is dry, precise and wry. The personal essays keep company with Woolf, Plath, Lispector and Nin.</p>
+  <p id="note" aria-live="polite">There is a drawer here. It contains opinions about the museum.</p>
+  <button id="draw">Open the drawer</button> <a class="btn" id="substack" hidden>Read the Substack</a>
 </section>
 
-<!-- Modals for nested pages -->
-<div class="modal-bg" id="modal-bg">
-  <div class="modal" id="modal-content">
-    <button class="close-btn" onclick="closeModal()">X</button>
-    <div id="modal-inner">
-      <!-- Content dynamically loaded here -->
-    </div>
-  </div>
-</div>
+<section class="room2">
+  <h2>The Mood Board</h2>
+  <p>A glimpse of what she pins when nobody has asked for a deliverable.</p>
+  <div id="pins"><p>The pictures are still being hung.</p></div>
+</section>
 
+<section class="room4">
+  <h2>Now in storage</h2>
+  <p>Currently studying for a B.Sc. in Data Science at the School of Data Science, Symbiosis Skills and Professional University, Pune. Holdings include supply chains, big data architecture and inventory models.</p>
+</section>
+
+<section class="shop">
+  <h2>Exit through the gift shop</h2>
+  <p>Nothing is for sale. You may take an intern, a collaborator or a strong opinion about your deck.</p>
+  <nav id="links"></nav>
+  <footer>No poets were harmed in the making of this dashboard.</footer>
+</section>
+</main>
 <script>
-function toggleMode() {
-  const body = document.body;
-  if(body.classList.contains('fun-mode')){
-    body.classList.remove('fun-mode');
-    body.classList.add('serious-mode');
-  } else {
-    body.classList.remove('serious-mode');
-    body.classList.add('fun-mode');
-  }
-}
-
-function scrollToSection(id){
-  document.getElementById(id).scrollIntoView({behavior:'smooth'});
-}
-
-function openModal(contentId){
-  const modalBg = document.getElementById('modal-bg');
-  const modalInner = document.getElementById('modal-inner');
-  modalBg.style.display = 'flex';
-
-  // Load dynamic nested content
-  let html = '';
-  if(contentId === 'proj1'){
-    html = `<h2>Brain Tumour Detection</h2>
-            <p><strong>Problem:</strong> Early detection of brain tumours is critical.</p>
-            <p><strong>Approach:</strong> CNNs, data augmentation, ensemble methods.</p>
-            <p><strong>Results:</strong> Accuracy X%, learned preprocessing & explainable AI.</p>
-            <div class="sub-page">
-              <h3>Notebook Insights</h3>
-              <p>Analyzed preprocessing steps, found patterns in mislabeled data...</p>
-            </div>`;
-  } else if(contentId === 'proj2'){
-    html = `<h2>Management Simulation</h2>
-            <p><strong>Problem:</strong> Decision-making under constraints.</p>
-            <p><strong>Approach:</strong> Strategy modeling and scenario analysis.</p>
-            <div class="sub-page">
-              <h3>Simulation Details</h3>
-              <p>Ran 50+ scenarios, observed trade-offs in resource allocation...</p>
-            </div>`;
-  } else if(contentId === 'poem1'){
-    html = `<h2>Poem 1</h2>
-            <p>“Data flows like rivers, thoughts like clouds… <br>Chaos makes sense in patterns unseen.”</p>
-            <div class="sub-page">
-              <p>Reflection: Even AI has a poetic soul when trained right.</p>
-            </div>`;
-  } else if(contentId === 'poem2'){
-    html = `<h2>Poem 2</h2>
-            <p>“Coffee fuels the code, strategy fuels the soul…”</p>
-            <div class="sub-page">
-              <p>Reflection: Productivity and creativity, hand in hand.</p>
-            </div>`;
-  }
-
-  modalInner.innerHTML = html;
-}
-
-function closeModal(){
-  document.getElementById('modal-bg').style.display = 'none';
-}
+// Fill these in; a button appears for each one.
+const LINKS={Email:18.patilvaishnavi@gmail.com"",LinkedIn:https://www.linkedin.com/in/patilvaishnavie/"",GitHub:https://github.com/vaieshnavi"","Résumé":"",Substack:"",Pinterest:https://www.pinterest.com/vaieshnavipatil/""};
+// Pinterest's widget loads only when this file is hosted outside claude.ai.
+if(LINKS.Pinterest){const a=document.createElement("a");a.href=LINKS.Pinterest;a.dataset.pinDo="embedUser";a.dataset.pinBoardWidth="900";a.dataset.pinScaleHeight="320";a.textContent="See the Pinterest";document.getElementById("pins").replaceChildren(a);const j=document.createElement("script");j.src="https://assets.pinterest.com/js/pinit.js";document.body.append(j)}
+for(const[n,u]of Object.entries(LINKS)){if(!u)continue;const a=document.createElement("a");a.className="btn";a.textContent=n;a.href=n==="Email"?"mailto:"+u:u;document.getElementById("links").append(a)}
+if(LINKS.Substack){const s=document.getElementById("substack");s.href=LINKS.Substack;s.hidden=false}
+let fast=false;
+document.getElementById("run").onclick=e=>{fast=!fast;document.getElementById("bar").style.width=fast?"35%":"100%";document.getElementById("time").textContent=fast?"With the machine: under 7 minutes, manual edits included.":"By hand in Excel: about 20 minutes per slip.";e.target.textContent=fast?"Go back to Excel":"Use the machine"};
+const notes=["The curator prefers prose to tables.","This exhibit was finished close to the deadline.","Please do not feed the pivot tables.","The gift shop has been informed of your interest.","A spreadsheet once tried to leave. It was formatted and returned."];
+let i=0;document.getElementById("draw").onclick=()=>{document.getElementById("note").textContent=notes[i++%notes.length]};
 </script>
-
 </body>
 </html>
