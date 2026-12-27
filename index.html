@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Museum of Vai</title>
-<meta name="claude:search" content="A playful portfolio for Vai, a data science student, designed as a small museum. Visitors walk through oxblood and racing green rooms and open exhibits about projects, work, leadership and writing.">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,800;1,500&family=EB+Garamond:wght@400;700&display=swap" rel="stylesheet">
+<meta name="claude:search" content="A playful portfolio for Vai, a data science student, designed as a small museum. Visitors walk through brightly painted, star-filled rooms and open exhibits about projects, work, leadership and writing.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=Karla:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1f1a14;--paper:#f3ead7;--tom:#6b1f2a;--blue:#14382b;--mus:#b8954f;--mint:#14382b;--pink:#0f2a20;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+:root{--ink:#24152e;--paper:#fffaf0;--tom:#ff5a3c;--blue:#2743d6;--mus:#ffc53d;--mint:#a8e6c5;--pink:#ffb3d1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--pink);color:var(--ink);font:1.05rem/1.55 "EB Garamond",sans-serif}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1;margin:0 0 .6rem}
+body{margin:0;background:var(--pink);color:var(--ink);font:1.05rem/1.55 Karla,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1;margin:0 0 .6rem}
 h1{font-size:clamp(3rem,11vw,7rem);font-weight:900}h2{font-size:clamp(2.2rem,6vw,3.6rem)}h3{font-size:1.5rem}
 section{padding:4rem max(1.2rem,calc((100% - 1000px)/2))}
-a{color:inherit}button,.btn{font:700 1rem "EB Garamond",sans-serif;color:var(--ink);background:var(--paper);border:3px solid var(--ink);border-radius:99px;padding:.6rem 1.1rem;cursor:pointer;box-shadow:4px 4px 0 var(--ink);text-decoration:none;display:inline-block}
+a{color:inherit}button,.btn{font:700 1rem Karla,sans-serif;color:var(--ink);background:var(--paper);border:3px solid var(--ink);border-radius:99px;padding:.6rem 1.1rem;cursor:pointer;box-shadow:4px 4px 0 var(--ink);text-decoration:none;display:inline-block}
 button:active{transform:translate(4px,4px);box-shadow:none}:focus-visible{outline:4px dashed var(--ink);outline-offset:4px}
 nav{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
 .hero{display:flex;flex-wrap:wrap;gap:2.5rem;align-items:center}.hero>div{flex:1 1 320px}
@@ -29,25 +29,19 @@ summary{cursor:pointer;font-weight:700;text-decoration:underline wavy var(--tom)
 .slip{margin-top:2rem}.bar{height:28px;background:var(--tom);border:3px solid var(--ink);border-radius:99px;width:100%;transition:width .9s cubic-bezier(.6,-.3,.3,1.4)}
 .pins{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;justify-content:center}
 .pin{width:210px;height:210px;border-radius:50%;border:4px solid var(--ink);background:var(--pink);display:grid;place-content:center;text-align:center;padding:1.2rem;box-shadow:6px 6px 0 var(--ink);line-height:1.3}
-.pin b{font:900 1.5rem/1.1 "Playfair Display",Georgia,serif;display:block}
-#note{min-height:5rem;font:400 clamp(1.5rem,4vw,2.3rem)/1.25 "Playfair Display",Georgia,serif;margin:1.5rem 0}
+.pin b{font:900 1.5rem/1.1 Fraunces,Georgia,serif;display:block}
+#note{min-height:5rem;font:400 clamp(1.5rem,4vw,2.3rem)/1.25 Fraunces,Georgia,serif;margin:1.5rem 0}
 footer{font-size:.9rem;margin-top:2.5rem}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-body{font-size:1.2rem}
-.hero,.room3{color:var(--paper)}.room1,.room4{background:var(--tom);color:var(--paper)}.room2{background:var(--paper)}
-h1,h2{font-weight:500;color:inherit}h1,.hero h1{font-style:italic}
-section{border-bottom:6px double var(--mus)}
-button,.btn{border:1px solid var(--mus);border-radius:2px;box-shadow:none;outline:1px solid var(--mus);outline-offset:3px}
-:focus-visible{outline:3px solid var(--mus)}
-.ex,.ex:nth-child(n){rotate:none;border:6px double var(--mus);box-shadow:none}
-.pin{background:var(--blue);color:var(--paper);border:6px double var(--mus);box-shadow:none}
-.bar{background:var(--mus);border-width:1px}
-.record{flex:0 0 auto;margin:auto;width:min(300px,80vw);aspect-ratio:1;border-radius:50%;padding:0;border:8px solid var(--mus);background:repeating-radial-gradient(circle,#111 0 4px,#2b2620 5px 6px);display:grid;place-items:center}
-.record:active{transform:none}
-.record span{width:42%;aspect-ratio:1;border-radius:50%;background:var(--tom);border:3px double var(--mus);display:grid;place-items:center;color:var(--paper);font:italic 500 4rem "Playfair Display",Georgia,serif}
-.record.on,.record:hover{animation:spin 3s linear infinite}@keyframes spin{to{rotate:360deg}}
-@media(prefers-reduced-motion:reduce){.record{animation:none!important}}
 #pins{margin-top:1.5rem;display:flex;justify-content:center;overflow-x:auto}
+.bigstar{margin:auto;background:none;border:0;box-shadow:none;padding:0;font-size:min(20rem,70vw);line-height:1;color:var(--mus);-webkit-text-stroke:5px var(--ink);animation:wob 3s ease-in-out infinite alternate}
+@keyframes wob{from{rotate:-10deg}to{rotate:10deg}}
+h2::before{content:"✦ "}h2::after{content:" ✧"}
+section{position:relative;overflow:hidden}
+.tw{position:absolute;pointer-events:none;animation:tw 2.4s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.15;scale:.6}to{opacity:.9;scale:1.2}}
+.fly{position:fixed;pointer-events:none;z-index:9}
+@media(prefers-reduced-motion:reduce){.bigstar,.tw{animation:none}}
 </style>
 </head>
 <body>
@@ -58,7 +52,7 @@ button,.btn{border:1px solid var(--mus);border-radius:2px;box-shadow:none;outlin
     <p>A small institution devoted to Vaishnavi, who studies data science in Pune, works in a founder’s office and writes things down. Admission is free. Touching the exhibits is encouraged.</p>
     <nav><a class="btn" href="#work">Things she built</a><a class="btn" href="#jobs">Things she runs</a><a class="btn" href="#words">Things she writes</a></nav>
   </div>
-  <button class="record" aria-label="Spin the record" aria-pressed="false" onclick="this.setAttribute('aria-pressed',this.classList.toggle('on'))"><span>V</span></button>
+  <button class="bigstar" aria-label="Make it rain stars" onclick="burst(innerWidth/2,innerHeight/3,40)">★</button>
 </section>
 
 <section class="room1" id="work">
@@ -116,7 +110,7 @@ button,.btn{border:1px solid var(--mus);border-radius:2px;box-shadow:none;outlin
 </main>
 <script>
 // Fill these in; a button appears for each one.
-const LINKS={Email:18.patilvaishnavi@gmail.com"",LinkedIn:https://www.linkedin.com/in/patilvaishnavie/"",GitHub:https://github.com/vaieshnavi"","Résumé":"",Substack:"",Pinterest:https://www.pinterest.com/vaieshnavipatil/""};
+const LINKS={Email:"",LinkedIn:"",GitHub:"","Résumé":"",Substack:"",Pinterest:""};
 // Pinterest's widget loads only when this file is hosted outside claude.ai.
 if(LINKS.Pinterest){const a=document.createElement("a");a.href=LINKS.Pinterest;a.dataset.pinDo="embedUser";a.dataset.pinBoardWidth="900";a.dataset.pinScaleHeight="320";a.textContent="See the Pinterest";document.getElementById("pins").replaceChildren(a);const j=document.createElement("script");j.src="https://assets.pinterest.com/js/pinit.js";document.body.append(j)}
 for(const[n,u]of Object.entries(LINKS)){if(!u)continue;const a=document.createElement("a");a.className="btn";a.textContent=n;a.href=n==="Email"?"mailto:"+u:u;document.getElementById("links").append(a)}
@@ -125,6 +119,11 @@ let fast=false;
 document.getElementById("run").onclick=e=>{fast=!fast;document.getElementById("bar").style.width=fast?"35%":"100%";document.getElementById("time").textContent=fast?"With the machine: under 7 minutes, manual edits included.":"By hand in Excel: about 20 minutes per slip.";e.target.textContent=fast?"Go back to Excel":"Use the machine"};
 const notes=["The curator prefers prose to tables.","This exhibit was finished close to the deadline.","Please do not feed the pivot tables.","The gift shop has been informed of your interest.","A spreadsheet once tried to leave. It was formatted and returned."];
 let i=0;document.getElementById("draw").onclick=()=>{document.getElementById("note").textContent=notes[i++%notes.length]};
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function star(cls,x,y,size){const e=document.createElement("span");e.className=cls;e.textContent=["★","✦","✧","✶"][Math.random()*4|0];e.setAttribute("aria-hidden","true");e.style.cssText=`left:${x};top:${y};font-size:${size}px`;return e}
+document.querySelectorAll("section").forEach(sec=>{for(let i=0;i<14;i++){const e=star("tw",(Math.random()<.5?Math.random()*7:91+Math.random()*7)+"%",Math.random()*95+"%",12+Math.random()*26);e.style.animationDelay=-Math.random()*3+"s";sec.append(e)}});
+function burst(x,y,n){if(calm)return;for(let i=0;i<n;i++){const e=star("fly",x+"px",y+"px",14+Math.random()*24);e.style.color=["#ff5a3c","#2743d6","#ffc53d","#ff6fae"][i%4];document.body.append(e);e.animate([{transform:"none",opacity:1},{transform:`translate(${(Math.random()-.5)*400}px,${(Math.random()-.3)*400}px) rotate(360deg)`,opacity:0}],{duration:900+Math.random()*600,easing:"ease-out"}).onfinish=()=>e.remove()}}
+addEventListener("click",e=>{if(e.detail)burst(e.clientX,e.clientY,8)});
 </script>
 </body>
 </html>
